@@ -1,0 +1,7 @@
+{
+  "pinch_threshold": 38,
+  "right_threshold": 40,
+  "scroll_sensitivity": 8,
+  "smoothing_window": 5,
+  "night_threshold": 50
+}

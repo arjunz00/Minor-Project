@@ -1,0 +1,129 @@
+⭐ MVP (Minimum Viable Product) Feature Set
+
+These are the core features your first working product MUST have and nothing more.
+They ensure smooth demo, good performance, and fully prove your concept.
+
+🟩 1. Real-Time Hand Tracking (Webcam Only)
+
+Track one hand
+
+Detect 21 Mediapipe landmarks
+
+Draw hand skeleton for debugging
+
+Show FPS on screen
+
+✔ Fast
+✔ Accurate
+✔ Works on CPU
+✔ Essential for everything else
+
+🟦 2. Cursor Control with Index Finger
+
+Control cursor using:
+
+Index fingertip position
+
+Camera → screen coordinate mapping
+
+Smoothing filter (Moving Average 3–5 frames)
+
+✔ MOST important feature
+✔ Required to show virtual mouse concept
+✔ Gives smooth, stable movement
+
+🟨 3. Basic Click Gestures
+
+For MVP, keep clicking very simple:
+
+Left Click → Pinch Gesture
+
+(Thumb + index finger close)
+
+Right Click → Two-finger pinch
+
+(Index + middle finger)
+
+Drag → Hold Pinch for >0.4 sec
+
+✔ These gestures are reliable
+✔ Easy to implement
+✔ No ML required
+✔ Works in all conditions
+
+🟧 4. Scrolling Gesture
+
+Simple and effective:
+
+Two-finger up/down movement = Scroll
+
+Track vertical distance between index & middle finger
+
+Map change → scroll units
+
+Add debounce to avoid sudden jumps
+
+✔ Scroll is essential for usability
+✔ Implemented using distance/angle
+
+🟪 5. Low-Light (Night Vision) Mode — CLAHE + Gamma
+
+Do not use heavy models in MVP.
+
+Include:
+
+Gamma correction
+
+Contrast-Limited Adaptive Histogram Equalization (CLAHE)
+
+Increase image brightness
+
+Reduce noise
+
+✔ Works on any webcam
+✔ Zero FPS drop
+✔ Demonstrates “night-vision optimization” requirement
+
+🟥 6. Mode Indicator + Gesture Feedback UI
+
+A simple overlay on the camera window:
+
+Cursor mode indicator
+
+Click animation (a circle flash)
+
+Scroll indicator
+
+Pinch detection debug lines
+
+✔ Helps user understand gesture detection
+✔ Improves demo quality drastically
+
+🟫 7. Privacy & Local Processing
+
+The MVP must:
+
+Process everything locally
+
+Ask user for consent before capturing gesture samples
+
+NOT save any camera frames
+
+Only save gesture data if user allows
+
+✔ Meets the “privacy & ethics” requirement
+✔ Simple to implement
+
+🟩 8. Stable Performance (25–30 FPS)
+
+MVP must run at:
+
+640×480 resolution
+
+25+ FPS
+
+CPU only
+
+✔ Smooth
+✔ Reliable
+✔ Demo-worthy
